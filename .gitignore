@@ -20,6 +20,9 @@ Thumbs.db
 
 # Financial documents / local data
 data/*.pdf
+data/raw/
+data/processed/
+data/infosys_ar2526
 
 # Logs
 *.log
